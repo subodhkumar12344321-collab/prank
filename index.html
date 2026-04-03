@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Click for Surprise 😄</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+    margin-top: 200px;
+}
+
+button{
+    padding: 20px 40px;
+    font-size: 22px;
+    background: red;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: darkred;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Click This Button For Free Gift 🎁</h1>
+
+<button onclick="startPrank()">CLICK ME</button>
+
+<script>
+function startPrank(){
+
+    for(let i=0;i<10;i++){
+        window.open("player.html","_blank");
+    }
+
+}
+</script>
+
+</body>
+</html>
